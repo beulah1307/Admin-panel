@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Car Showroom Admin Panel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="admin-panel">
+    <h1>🚗 Car Showroom Admin Panel</h1>
+
+    <form id="carForm">
+      <input type="text" id="model" placeholder="Car Model" required />
+      <input type="text" id="brand" placeholder="Brand" required />
+      <input type="number" id="price" placeholder="Price (₹)" required />
+      <input type="text" id="color" placeholder="Color" required />
+      <button type="submit">Add Car</button>
+    </form>
+
+    <table id="carTable" border="1">
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Brand</th>
+          <th>Price</th>
+          <th>Color</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Dynamic rows will appear here -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
